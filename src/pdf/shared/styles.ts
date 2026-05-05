@@ -1,0 +1,45 @@
+import { StyleSheet } from "@react-pdf/renderer";
+
+export const styles = StyleSheet.create({
+  page: {
+    paddingTop: 56,
+    paddingBottom: 56,
+    paddingHorizontal: 64,
+    fontFamily: "Helvetica",
+    fontSize: 11,
+    lineHeight: 1.5,
+    color: "#0a0a0a",
+  },
+  header: {
+    textAlign: "center",
+    marginBottom: 24,
+  },
+  republic: { fontSize: 10 },
+  province: { fontSize: 10 },
+  city: { fontSize: 10 },
+  brgy: { fontSize: 13, fontFamily: "Helvetica-Bold", marginTop: 4 },
+  brgyOffice: { fontSize: 10, fontFamily: "Helvetica-Bold" },
+  divider: { borderTopWidth: 2, borderTopColor: "#0a0a0a", marginVertical: 16 },
+  thinDivider: { borderTopWidth: 0.5, borderTopColor: "#9ca3af", marginVertical: 12 },
+  controlNo: { textAlign: "right", fontSize: 10, color: "#525252", marginBottom: 24 },
+  title: {
+    textAlign: "center",
+    fontSize: 18,
+    fontFamily: "Helvetica-Bold",
+    letterSpacing: 2,
+    marginVertical: 18,
+  },
+  body: { textAlign: "justify", marginBottom: 14 },
+  paragraph: { marginBottom: 10 },
+  signatures: {
+    marginTop: 60,
+    flexDirection: "row",
+    justifyContent: "space-between",
+  },
+  signBlock: { width: "45%", textAlign: "center" },
+  signLine: { borderTopWidth: 1, borderTopColor: "#0a0a0a", marginTop: 36, paddingTop: 4 },
+  signName: { fontFamily: "Helvetica-Bold", fontSize: 11 },
+  signRole: { fontSize: 9, color: "#404040" },
+  meta: { fontSize: 9, color: "#525252", marginTop: 24 },
+  bold: { fontFamily: "Helvetica-Bold" },
+});
